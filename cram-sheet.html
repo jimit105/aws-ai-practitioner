@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AIF-C01 One-Page Cram Sheet</title>
+<meta name="description" content="One-page cram sheet for the AWS Certified AI Practitioner (AIF-C01) exam.">
+<link rel="canonical" href="https://jimit105.github.io/aws-ai-practitioner/cram-sheet.html">
+<meta property="og:title" content="AWS AI Practitioner (AIF-C01) Cram Sheet">
+<meta property="og:description" content="One-page cram sheet for the AWS Certified AI Practitioner (AIF-C01) exam.">
+<meta property="og:url" content="https://jimit105.github.io/aws-ai-practitioner/cram-sheet.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+@page{size:letter portrait;margin:0}
+*{box-sizing:border-box}body{margin:0;background:#e9edf3;color:#1b2433;font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif}
+.page{max-width:1100px;margin:0 auto;background:#fff;padding:20px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;border-bottom:2px solid #1b2433;padding-bottom:4px;margin-bottom:8px}h1{font-size:1.45em;margin:0}header p{margin:0}
+.cols{columns:3 290px;column-gap:14px}
+section{break-inside:avoid;margin:0 0 9px;border-top:3px solid var(--c);padding-top:3px}h2{font-size:1.06em;margin:0 0 2px;color:var(--c)}
+p{margin:0 0 2px}dl{margin:0;display:grid;grid-template-columns:auto 1fr;column-gap:7px}dt{font-weight:700}dd{margin:0}dt,dd{border-bottom:1px solid #e4e8ef;padding:1px 0}
+.d1{--c:#1d5fd1}.d2{--c:#7437c9}.d3{--c:#0b7268}.d4{--c:#a34a06}.d5{--c:#b81e4b}.x{--c:#44546a}
+.fine{margin:4px 0 0;color:#566176;font-size:.86em}.nav{max-width:1100px;margin:0 auto;padding:10px 20px}.nav a{color:#1a5fd0;margin-right:16px}
+@media print{.nav{display:none}html,body{background:#fff}body{font-size:8.6pt;line-height:1.27}.page{width:8.5in;height:11in;max-width:none;padding:.32in .36in;overflow:hidden}.cols{columns:3;column-gap:.15in}section{margin-bottom:5pt}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style></head><body><nav class="nav"><a href="./">Home</a><a href="slideshow.html">Slideshow</a><a href="cram-sheet.pdf">Print version (PDF)</a></nav><div class="page">
+<header><h1>AWS AI Practitioner (AIF-C01) Cram Sheet</h1><p>65 questions · 90 min · pass 700/1,000 · no penalty for guessing · weights: D1 20%, D2 24%, D3 28%, D4 14%, D5 14%</p></header>
+<div class="cols">
+<section class="d1"><h2>D1 · Learning and techniques</h2><p>AI ⊃ ML ⊃ deep learning ⊃ GenAI. Agentic AI = models that plan and use tools.</p><dl>
+<dt>Supervised</dt><dd>Labels: classification, regression</dd><dt>Unsupervised</dt><dd>No labels: clustering, anomalies</dd><dt>Reinforcement</dt><dd>Rewards and penalties</dd><dt>Skip ML</dt><dd>Exact answer needed, little data, cost too high</dd></dl></section>
+<section class="d1"><h2>D1 · SageMaker AI inference</h2><dl>
+<dt>Real-time</dt><dd>Steady traffic, low latency</dd><dt>Serverless</dt><dd>Spiky traffic, cold starts OK</dd><dt>Asynchronous</dt><dd>Up to 1 GB and 1 hour; queued</dd><dt>Batch</dt><dd>Whole dataset, no endpoint</dd></dl></section>
+<section class="d1"><h2>D1 · Metrics</h2><dl>
+<dt>Accuracy</dt><dd>(TP+TN)/all; balanced classes only</dd><dt>Precision</dt><dd>TP/(TP+FP); false alarms costly</dd><dt>Recall</dt><dd>TP/(TP+FN); misses costly</dd><dt>F1</dt><dd>Balance of both; imbalanced data</dd><dt>RMSE, R²</dt><dd>Regression</dd><dt>Drift</dt><dd>Data changes → monitor, retrain</dd></dl></section>
+<section class="d1"><h2>D1 · AI services</h2><dl>
+<dt>Comprehend</dt><dd>Text meaning, sentiment, PII</dd><dt>Transcribe</dt><dd>Speech → text</dd><dt>Polly</dt><dd>Text → speech</dd><dt>Translate</dt><dd>Languages</dd><dt>Lex</dt><dd>Chatbots (intents, slots)</dd><dt>Rekognition</dt><dd>Images and video</dd><dt>Textract</dt><dd>Forms and tables in documents</dd><dt>Personalize</dt><dd>Recommendations</dd></dl></section>
+<section class="d2"><h2>D2 · GenAI basics</h2><dl>
+<dt>Token</dt><dd>Unit of text; pay for input + output</dd><dt>Embedding</dt><dd>Vector that captures meaning</dd><dt>Transformer</dt><dd>LLM design; self-attention</dd><dt>Diffusion</dt><dd>Images from noise</dd><dt>Context eng.</dt><dd>Managing all the model sees</dd><dt>Weak spots</dt><dd>Hallucination, nondeterminism, stale data</dd></dl></section>
+<section class="d2"><h2>D2 · Agents</h2><p><b>Agent</b> = model + instructions + tools + memory. <b>MCP</b>: agent ↔ tools. <b>A2A</b>: agent ↔ agent.</p><p><b>Patterns:</b> supervisor, workflow (fixed), graph (paths), swarm (peer handoffs).</p><p><b>AgentCore:</b> Runtime (host), Memory, Gateway (APIs → MCP tools), Identity (credentials), Policy (allowed actions), Observability, Evaluations.</p></section>
+<section class="d2"><h2>D2 · Pick the service</h2><dl>
+<dt>Bedrock</dt><dd>FMs by API, serverless</dd><dt>SageMaker AI</dt><dd>Full control: train, tune, host</dd><dt>JumpStart</dt><dd>Hub of pre-trained models</dd><dt>Nova</dt><dd>Amazon's own FMs</dd><dt>Strands</dt><dd>Open source agent SDK</dd><dt>Kiro</dt><dd>AI development environment</dd><dt>Quick</dt><dd>Business users: BI, research, tasks</dd><dt>Transform</dt><dd>Migrate legacy workloads</dd></dl></section>
+<section class="d2"><h2>D2 · Bedrock cost</h2><dl>
+<dt>Standard</dt><dd>Default, pay per token</dd><dt>Priority</dt><dd>Faster, costs more</dd><dt>Flex</dt><dd>Slower, discounted</dd><dt>Reserved</dt><dd>1 or 3 months, critical load</dd><dt>Batch</dt><dd>About 50% off, not real time</dd><dt>Provisioned</dt><dd>Hourly capacity; many custom models</dd><dt>Caching</dt><dd>Repeated prompt start</dd></dl></section>
+<section class="d3"><h2>D3 · Customize (cheap → costly)</h2><p><b>Prompting → RAG → fine-tuning → pre-training</b></p><p><b>Facts change?</b> RAG. <b>Style or behavior?</b> Fine-tune. <b>Smaller, cheaper model?</b> Distillation (teacher → student).</p><p><b>RAG:</b> chunk → embed → store → retrieve → add to prompt → answer with sources. Managed by Bedrock Knowledge Bases.</p><p><b>Vectors:</b> OpenSearch, Aurora and RDS PostgreSQL (pgvector), Neptune (graph), DocumentDB, ElastiCache, S3 Vectors.</p></section>
+<section class="d3"><h2>D3 · Prompts and settings</h2><dl>
+<dt>Temperature</dt><dd>Low = consistent, high = creative</dd><dt>Top P, Top K</dt><dd>Limit candidate tokens</dd><dt>Zero-, few-shot</dt><dd>No examples; several examples</dd><dt>Chain-of-thought</dt><dd>Step-by-step reasoning</dd><dt>Injection</dt><dd>Text overrides instructions</dd><dt>Jailbreak</dt><dd>Bypasses safety rules</dd><dt>Poisoning</dt><dd>Bad training or RAG data</dd></dl></section>
+<section class="d3"><h2>D3 · Training and evaluation</h2><p><b>Pre-training:</b> unlabeled. <b>Fine-tuning:</b> labeled pairs. <b>RLHF:</b> human rankings.</p><dl>
+<dt>ROUGE</dt><dd>Summaries</dd><dt>BLEU</dt><dd>Translation</dd><dt>BERTScore</dt><dd>Similar meaning</dd><dt>LLM-as-a-judge</dt><dd>Fast, scalable scoring</dd><dt>Faithfulness</dt><dd>Answer sticks to the sources</dd><dt>Business</dt><dd>Task completion, satisfaction, cost per interaction</dd></dl></section>
+<section class="d4"><h2>D4 · Responsible AI</h2><p><b>Guardrails:</b> content filters, denied topics, word filters, PII filters, contextual grounding, Automated Reasoning.</p><dl>
+<dt>Underfitting</dt><dd>High bias; poor everywhere</dd><dt>Overfitting</dt><dd>High variance; good in training only</dd><dt>Subgroup check</dt><dd>Finds unfair results by group</dd><dt>Transparency</dt><dd><i>How</i> it was built</dd><dt>Explainability</dt><dd><i>Why</i> this output (SHAP)</dd><dt>Model Cards</dt><dd>Intended use, risk, results</dd></dl><p>Simple models: easier to explain, may be less accurate.</p></section>
+<section class="d5"><h2>D5 · Security and governance</h2><dl>
+<dt>IAM</dt><dd>Least privilege; use roles</dd><dt>KMS</dt><dd>Encryption keys</dd><dt>Macie</dt><dd>PII in S3</dd><dt>PrivateLink</dt><dd>Private access, no internet</dd><dt>Inspector</dt><dd>Vulnerabilities</dd><dt>CloudTrail</dt><dd>Who did what</dd><dt>Config</dt><dd>Settings and changes</dd><dt>CloudWatch</dt><dd>Metrics and logs</dd><dt>Artifact</dt><dd>AWS compliance reports</dd><dt>Trusted Advisor</dt><dd>Best-practice checks</dd></dl><p><b>Yours to secure:</b> data, access, prompts, app. Prompt injection is <b>your</b> job.</p></section>
+<section class="d5"><h2>D5 · Scoping Matrix</h2><p><b>1</b> consumer app · <b>2</b> enterprise app · <b>3</b> pre-trained model (RAG) · <b>4</b> fine-tuned · <b>5</b> self-trained. Higher = more responsibility.</p></section>
+<section class="x"><h2>Easy to mix up</h2><p><b>Guardrails</b> check content; <b>Policy</b> controls agent actions.</p><p><b>Budgets</b> alert; <b>Cost Explorer</b> analyzes.</p><p><b>Low temperature</b> = consistent, not always true.</p><p><b>Invocation logging</b> (prompts, responses) is off by default.</p></section>
+</div><p class="fine">Personal, unofficial study aid. Not published or endorsed by AWS. Last checked December 29, 2026. jimit105.github.io/aws-ai-practitioner</p></div></body></html>
