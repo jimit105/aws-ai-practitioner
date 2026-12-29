@@ -18,4 +18,4 @@ This is a personal, unofficial study aid. It is not published or endorsed by AWS
 
 ## Notes
 
-Plain HTML with no build step and no tracking. Quiz answers are saved only in your own browser. Found a mistake? Please open an issue.
+Plain HTML with no build step. The site uses Google Analytics to count visits. Quiz answers are saved only in your own browser. Found a mistake? Please open an issue.
